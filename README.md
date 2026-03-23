@@ -1,0 +1,23 @@
+# Vehicle Utils for SA-MP/open.mp
+
+## Summary
+
+- [Vehicle Utils for SA-MP/open.mp](#vehicle-utils-for-sa-mpopenmp)
+  - [Summary](#summary)
+  - [Introduction](#introduction)
+  - [Changelog](#changelog)
+  - [Contributing to the project](#contributing-to-the-project)
+
+## Introduction
+
+This script adds some new various functionalities related to vehicles in SA-MP/open.mp. It is designed to be used as a library, so you can include it in your own scripts and use the functions provided by it.
+You can find the full list of functions and their documentation in [WIKI.md](docs/WIKI.md).
+
+## Changelog
+
+All notable changes to this project will be documented in the [CHANGELOG.md](CHANGELOG.md) file.
+
+## Contributing to the project
+
+Before starting, please read the [License](LICENSE) to understand the permissions and limitations of the project.
+All information related to contributing to the project can be found in the [CONTRIBUTING.md](CONTRIBUTING.md) file. It is **mandatory** to read it before contributing to the project in order to follow the conventions and make the development process easier for everyone. Thank you for your understanding
