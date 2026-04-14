@@ -4,7 +4,7 @@
 	#error You cannot include vehicle_utils more than once!
 #endif
 
-#define _VEHICLE_UTILS_VERSION "2.0.0"
+#define _VEHICLE_UTILS_VERSION "2.1.0"
 
 #if defined SpeedCheck
 	#undef SpeedCheck
@@ -55,6 +55,27 @@ static const max_seats_per_vehicle[] =
 stock bool:IsValidVehicleModel(modelid)
 {
 	return (modelid >= 400 && modelid <= 611);
+}
+
+stock IsVehicleModelBike(modelid)
+{
+	if (!IsValidVehicleModel(modelid)) return false;
+
+	return 
+		modelid == 448 // PizzaBoy
+		|| modelid == 461 // PCJ-600
+		|| modelid == 462 // Faggio
+		|| modelid == 463 // Freeway
+		|| modelid == 468 // Sanchez
+		|| modelid == 481 // BMX
+		|| modelid == 509 // Bike
+		|| modelid == 510 // Mountain Bike
+		|| modelid == 521 // FCR-900
+		|| modelid == 522 // NRG-500
+		|| modelid == 523 // HPV1000
+		|| modelid == 581 // BF-400
+		|| modelid == 586 // Wayfarer
+	;
 }
 
 stock GetMaxSeatsByVehicleModelId(modelid)

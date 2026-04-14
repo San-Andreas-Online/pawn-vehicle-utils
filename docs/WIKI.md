@@ -7,6 +7,8 @@
   - [Installation](#installation)
   - [Defines](#defines)
   - [⚙️ Functions](#️-functions)
+    - [`IsVehicleModelBike`](#isvehiclemodelbike)
+      - [Example usage of IsVehicleModelBike](#example-usage-of-isvehiclemodelbike)
     - [`IsValidVehicleModel`](#isvalidvehiclemodel)
       - [Example usage of IsValidVehicleModel](#example-usage-of-isvalidvehiclemodel)
     - [`GetMaxSeatsByVehicleModelId`](#getmaxseatsbyvehiclemodelid)
@@ -40,6 +42,29 @@
 | `VEHICLE_COLLISION_DETECTION_DELAY_MS` | Delay between each trigger of vehicle collision detection. | `500`          |
 
 ## ⚙️ Functions
+
+### `IsVehicleModelBike`
+
+```pawn
+IsVehicleModelBike(modelid)
+```
+
+> Checks if the given model ID corresponds to a bike.
+>
+> - **modelid**: The ID of the vehicle model.
+> 
+> - **Returns**: `true` if the model is a bike, `false` otherwise.
+
+#### Example usage of IsVehicleModelBike
+
+```pawn
+new modelid = 509;
+if (IsVehicleModelBike(modelid)) {
+    printf("Model %d is a bike.", modelid);
+} else {
+    printf("Model %d is not a bike.", modelid);
+}
+```
 
 ### `IsValidVehicleModel`
 
