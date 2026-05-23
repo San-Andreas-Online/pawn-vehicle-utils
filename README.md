@@ -13,6 +13,15 @@
 This script adds some new various functionalities related to vehicles in SA-MP/open.mp. It is designed to be used as a library, so you can include it in your own scripts and use the functions provided by it.
 You can find the full list of functions and their documentation in [WIKI.md](docs/WIKI.md).
 
+<div align="center">
+
+If you like this project, consider supporting us!
+
+[![PayPal](https://img.shields.io/badge/paypal-One%20Time%20Donation-003087?style=flat&logo=paypal)](https://paypal.me/MichaelAceAnderson)
+[![Patreon](https://img.shields.io/badge/patreon-Subscription-FF424D?style=flat&logo=patreon)](https://www.patreon.com/posts/san-andreas-open-153811828)
+
+</div>
+
 ## Changelog
 
 All notable changes to this project will be documented in the [CHANGELOG.md](CHANGELOG.md) file.
